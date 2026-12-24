@@ -1,3 +1,12 @@
+# This file indicates text and data mining opt-out
+
+# Baseline restrictions that apply to any unknown crawler,
+# including DeepSeek-style anonymous requests
+User-agent: *
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+
 User-agent: ChatGPT-User
 Disallow: /
 
